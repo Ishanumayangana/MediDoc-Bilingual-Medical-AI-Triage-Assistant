@@ -7,7 +7,7 @@ MediDoc is a bilingual medical AI triage assistant built with Streamlit, LangGra
 - It combines conversational AI with a real workflow graph instead of a single prompt-response loop.
 - It supports typed and voice-based input in the same UI.
 - It handles both English and Sinhala prompts.
-- It persists patient, booking, and doctor data in SQLite instead of JSON files.
+- It persists patient, booking, and doctor data in SQLite.
 - It uses local retrieval plus LLM reasoning, which is closer to how production health assistants are actually designed.
 
 ## Technology Stack
