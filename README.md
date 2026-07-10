@@ -106,7 +106,7 @@ streamlit run app.py
 
 ## Data Storage
 
-MediDoc no longer uses JSON files for patient or booking storage. All structured app data is saved in SQLite at:
+All structured app data is saved in SQLite at:
 
 - `data/medi_friend.db`
 
